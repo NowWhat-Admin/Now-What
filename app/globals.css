@@ -18,7 +18,7 @@ html, body {
   margin: 0;
   background: var(--bg);
   color: var(--navy);
-  font-family: var(--font-figtree), system-ui, sans-serif;
+  font-family: 'Figtree', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 

@@ -1,12 +1,4 @@
-import { Figtree } from 'next/font/google';
 import './globals.css';
-
-const figtree = Figtree({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
-  variable: '--font-figtree',
-  display: 'swap',
-});
 
 export const metadata = {
   title: 'Now What? – Your next step starts here.',
@@ -16,7 +8,15 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-GB" className={figtree.variable}>
+    <html lang="en-GB">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
