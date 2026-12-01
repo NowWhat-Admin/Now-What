@@ -115,7 +115,7 @@ export default function HomePage() {
           <div className="container section" style={{ paddingTop: 72, paddingBottom: 72 }}>
             <h2>Get in touch</h2>
             <p className="sub">
-              Questions about Now What? Email <strong>[contact email]</strong> and we&apos;ll get back
+              Questions about Now What? Email <a href="mailto:hello@now-what.co.uk" style={{ fontWeight: 700 }}>hello@now-what.co.uk</a> and we&apos;ll get back
               to you.
             </p>
           </div>
