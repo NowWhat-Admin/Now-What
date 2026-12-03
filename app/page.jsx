@@ -11,7 +11,9 @@ export default function HomePage() {
           <div className="hero-text">
             <p className="eyebrow">For university leavers</p>
             <h1>
-              Finished your degree? Let&apos;s work out <span className="accent">what&apos;s next.</span>
+              Graduated.
+              <br />
+              <span className="squiggle">Now what?</span>
             </h1>
             <p className="lead">
               Now What? turns &ldquo;I&apos;ve graduated&rdquo; into a clear plan. Tell us about your
@@ -31,7 +33,7 @@ export default function HomePage() {
             <div className="hero-card">
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
                 <strong style={{ fontSize: 18 }}>Your plan</strong>
-                <span className="pill" style={{ background: 'var(--coral-tint)' }}>
+                <span className="pill" style={{ background: 'var(--white)' }}>
                   2 due this week
                 </span>
               </div>

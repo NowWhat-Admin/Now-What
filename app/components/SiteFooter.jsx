@@ -17,7 +17,7 @@ export default function SiteFooter() {
           <Link href="/privacy">Privacy policy</Link>
           <Link href="/privacy#cookies">Cookies</Link>
           <Link href="/#contact">Contact</Link>
-          <span style={{ color: '#c9cedc' }}>© {new Date().getFullYear()} Now What?</span>
+          <span style={{ color: '#d8ccbd' }}>© {new Date().getFullYear()} Now What?</span>
         </nav>
       </div>
     </footer>
